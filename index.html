@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WhatsApp Clone</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+  <div class="app">
+    <!-- Sidebar esquerda -->
+    <aside class="sidebar">
+      <header class="sidebar-header">
+        <h1>WhatsApp</h1>
+        <div class="sidebar-icons">
+          <i class="fa-solid fa-users"></i>
+          <i class="fa-solid fa-circle-notch"></i>
+          <i class="fa-solid fa-comment-dots"></i>
+          <i class="fa-solid fa-ellipsis-vertical"></i>
+        </div>
+      </header>
+
+      <div class="search-bar">
+        <input type="text" placeholder="Pesquisar ou começar nova conversa">
+      </div>
+
+      <div class="chat-filters">
+        <button class="active">Tudo</button>
+        <button>Não lidas</button>
+        <button>Favoritas</button>
+        <button>Grupos</button>
+      </div>
+
+      <div class="chat-list">
+        <div class="chat">
+          <div class="avatar"></div>
+          <div class="chat-info">
+            <span class="chat-name">Christiano</span>
+            <span class="chat-last">Ta muito chato em casa</span>
+          </div>
+          <span class="chat-time">12:45</span>
+        </div>
+        <div class="chat">
+          <div class="avatar"></div>
+          <div class="chat-info">
+            <span class="chat-name">Marcelo</span>
+            <span class="chat-last">Bora joga bola</span>
+          </div>
+          <span class="chat-time">Ontem</span>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Área principal -->
+    <main class="chat-area">
+      <header class="chat-header">
+        <div class="chat-contact">
+          <div class="avatar"></div>
+          <div>
+            <h2>Contato Genérico</h2>
+            <small>online</small>
+          </div>
+        </div>
+        <div class="chat-icons">
+          <i class="fa-solid fa-magnifying-glass"></i>
+          <i class="fa-solid fa-ellipsis-vertical"></i>
+        </div>
+      </header>
+
+      <div class="messages">
+        <div class="message received">Oi, tudo bem?</div>
+        <div class="message sent">Tudo sim, e você?</div>
+        <div class="message received">Também! Bora sair amanhã?</div>
+        <div class="message sent">Combinado 😃</div>
+      </div>
+
+      <footer class="message-input">
+        <i class="fa-regular fa-face-smile"></i>
+        <i class="fa-solid fa-paperclip"></i>
+        <input type="text" placeholder="Digite uma mensagem">
+        <i class="fa-solid fa-microphone"></i>
+      </footer>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
